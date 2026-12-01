@@ -1,0 +1,1 @@
+This week, a stranger's approval changes everything: a senior engineer you have never met will approve your pull request without reading a single line.
